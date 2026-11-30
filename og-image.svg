@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0a0a0f"/>
+  <circle cx="950" cy="140" r="280" fill="#8ce0cb" opacity=".08"/>
+  <circle cx="190" cy="580" r="260" fill="#8ce0cb" opacity=".05"/>
+  <text x="100" y="285" fill="#8ce0cb" font-family="Arial,sans-serif" font-size="24" letter-spacing="7">PORTFOLIO · 2026</text>
+  <text x="100" y="380" fill="#f3f5f4" font-family="Arial,sans-serif" font-size="64" font-weight="700">Rucha Raghav Walvekar</text>
+  <text x="100" y="450" fill="#a6b0ad" font-family="Arial,sans-serif" font-size="30">Thoughtful software, curious ideas, and calmer productivity.</text>
+</svg>
