@@ -8,7 +8,7 @@ const buildDirectory = path.join(projectRoot, "dist");
 const builtIndex = await readFile(path.join(buildDirectory, "index.html"), "utf8");
 await writeFile(path.join(projectRoot, "index.html"), builtIndex.replace(/\r\n/g, "\n"));
 
-for (const filename of ["favicon.svg", "og-image.svg"]) {
+for (const filename of ["favicon.svg", "og-image.svg", "Rucha-Walvekar-Resume.pdf"]) {
   await cp(path.join(buildDirectory, filename), path.join(projectRoot, filename));
 }
 

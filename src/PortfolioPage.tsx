@@ -207,7 +207,7 @@ export default function PortfolioPage() {
               <span>Scroll to explore</span>
               <a href="#about" aria-label="Scroll to about section"><ArrowDown size={16} /></a>
               <span className="hero-location">
-                Pune, India · {content.profile.age} years curious
+                {content.profile.location} · {content.profile.age} years curious
               </span>
             </div>
           </div>
@@ -348,7 +348,7 @@ export default function PortfolioPage() {
                   <h3>{content.education.institution}</h3>
                   <p>{content.education.degree}</p>
                   <div className="education-details">
-                    <span>Graduating {content.education.graduation}</span>
+                    <span>Expected {content.education.graduation}</span>
                     <span>CGPA {content.education.cgpa}</span>
                   </div>
                 </div>
