@@ -193,14 +193,14 @@ export default function PortfolioPage() {
               </div>
             </Reveal>
             <Reveal className="hero-aside">
-              <div className="hero-art" aria-label="Decorative abstract code illustration">
-                <div className="art-orbit orbit-one" />
-                <div className="art-orbit orbit-two" />
-                <div className="art-core"><Code2 size={54} strokeWidth={1.3} /></div>
-                <span className="art-star star-one">✳</span>
-                <span className="art-star star-two">✦</span>
-                <span className="art-label label-one">curious by default</span>
-                <span className="art-label label-two">building in progress</span>
+              <div className="hero-art">
+                <div className="art-orbit orbit-one" aria-hidden="true" />
+                <div className="art-orbit orbit-two" aria-hidden="true" />
+                <div className="art-core profile-photo-core">
+                  <img src="/profile.jpg" alt={`${content.profile.name} portrait`} />
+                </div>
+                <span className="art-star star-one" aria-hidden="true">✳</span>
+                <span className="art-star star-two" aria-hidden="true">✦</span>
               </div>
             </Reveal>
             <div className="hero-bottom">
