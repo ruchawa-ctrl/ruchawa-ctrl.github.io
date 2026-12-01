@@ -62,6 +62,8 @@ textarea:focus-visible {
   --subtle: #66716e;
   --line: #242a2d;
   --line-strong: #303a3b;
+  position: relative;
+  isolation: isolate;
   background: var(--bg);
   color: var(--text);
   font-family: var(--font-body);
@@ -69,6 +71,42 @@ textarea:focus-visible {
   min-height: 100vh;
   overflow: clip;
   transition: background-color 240ms ease, color 240ms ease;
+}
+
+.site-shell::before,
+.site-shell::after {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+}
+
+.site-shell::before {
+  background: url("/constellation.svg") center / cover no-repeat;
+  opacity: 0.34;
+  animation: constellation-pulse 9s ease-in-out infinite alternate;
+}
+
+.site-shell::after {
+  background-image:
+    radial-gradient(circle, rgba(220, 255, 246, 0.78) 0 1px, transparent 1.7px),
+    radial-gradient(circle, rgba(140, 224, 203, 0.7) 0 1px, transparent 1.8px),
+    radial-gradient(circle, rgba(220, 255, 246, 0.58) 0 1px, transparent 1.6px);
+  background-position: 0 0, 83px 47px, 31px 116px;
+  background-size: 173px 191px, 239px 227px, 307px 281px;
+  opacity: 0.3;
+  animation: star-twinkle 5s ease-in-out infinite alternate;
+}
+
+@keyframes constellation-pulse {
+  from { opacity: 0.2; }
+  to { opacity: 0.38; }
+}
+
+@keyframes star-twinkle {
+  from { opacity: 0.16; }
+  to { opacity: 0.38; }
 }
 
 .theme-light {
@@ -87,6 +125,14 @@ textarea:focus-visible {
 
 .theme-light .hero-grid-pattern {
   opacity: 0.15;
+}
+
+.theme-light.site-shell::before {
+  opacity: 0.14;
+}
+
+.theme-light.site-shell::after {
+  opacity: 0.13;
 }
 
 .theme-light .brand-dot {
