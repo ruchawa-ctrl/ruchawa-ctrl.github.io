@@ -11,7 +11,7 @@ await writeFile(path.join(projectRoot, "index.html"), builtIndex.replace(/\r\n/g
 for (const filename of [
   "favicon.svg",
   "og-image.svg",
-  "profile.jpg",
+  "profile.png",
   "Rucha-Walvekar-Resume.pdf",
 ]) {
   await cp(path.join(buildDirectory, filename), path.join(projectRoot, filename));

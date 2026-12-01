@@ -197,7 +197,7 @@ export default function PortfolioPage() {
                 <div className="art-orbit orbit-one" aria-hidden="true" />
                 <div className="art-orbit orbit-two" aria-hidden="true" />
                 <div className="art-core profile-photo-core">
-                  <img src="/profile.jpg" alt={`${content.profile.name} portrait`} />
+                  <img src="/profile.png" alt={`${content.profile.name} portrait`} />
                 </div>
                 <span className="art-star star-one" aria-hidden="true">✳</span>
                 <span className="art-star star-two" aria-hidden="true">✦</span>
